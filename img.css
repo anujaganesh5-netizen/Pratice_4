@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+   margin: 0;
+   padding:0;
+   background-image: url(/assets/Screenshot\ \(42\).png);
+   background-size: cover;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+ .img_music{
+  float: right;
+  width: 400px;
+  height: 300px;
+  border-radius: 20px;
+ 
+}
+.music{
+  position: absolute;
+  width: 70%;
+  height: 350px ;
+}
+section{
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top:200px ;
+  height: 35;
+  height:500px;
+  width: 100%;
+  background: linear-gradient(lightcoral,white);
+  position: relative;
+  justify-content: space-around;
+  
+ 
+}
